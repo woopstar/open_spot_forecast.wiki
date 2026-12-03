@@ -9,4 +9,5 @@
 - [Persistence](persistence) — SQLite storage schema and migrations
 - [Stromligning Integration](stromligning_integration) — Price-source priority
 - [Using Existing Sensors](using_existing_sensors) — Sensor wiring reference
+- [Loop-Friendly Training](loop_friendly_training) — GIL switch interval during heavy jobs
 
